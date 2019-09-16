@@ -4,11 +4,19 @@ A turn based strategy game where you control one of five powerful cults vying fo
 
 ## Army
 Build an army, balancing between cheap, efficient units and the more powerful with diminishing returns
+
 ![Buying Unit](https://media.giphy.com/media/Vhuc1KXgyp5V117EVG/giphy.gif)
 
 ## Battle
 After building your forces, bring them into battle
+
 ![Battle](https://media.giphy.com/media/lSJRkLaZfzQoE7RQny/giphy.gif)
+
+## AI
+Battle against AIs with varying personalities game to game, with weighted preferences for industry, armies, offence, defence, upgrades, and rituals.
+And don't worry, the AI only knows as much as you do. It will have to scout opposing armies and estimate their strength, so hiding information and being unpredictable can give you an edge.
+The AI partially acts as a state-based agent as it has a series of states it moves between including, scouting, attacking, protecting, spending, and others. Meanwhile, it acts as a utility agent when determining what to buy, by calculating the expected utility of each possible unit, building, or new army. These decisions are based on a wide variety of factors, such as the strength of nearby enemies, how much has been invested in industry vs armies, how many armies you have and where they're positioned, etc.
+
 
 ## Tile Menu
 See your tile's **Army**, **Income**, **Temple**, **Altar**, **Ritual**, and **Effigy**
