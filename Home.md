@@ -28,7 +28,7 @@ Or The evolving Paratrophs?
 
 
 ## Army
-Build an army, balancing between cheap, efficient units and the more powerful with diminishing returns
+Build an army, balancing between cheap, efficient units and more powerful units with diminishing returns
 
 ![Buying Unit](https://media.giphy.com/media/Vhuc1KXgyp5V117EVG/giphy.gif)
 
