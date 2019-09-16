@@ -62,7 +62,7 @@ Whether fortifying defenses or growing your economy, **Altars** can make a big i
 Playing to your factions strengths will generate **Zeal**, a second resource which can be spent on active rituals or passive upgrades.
 
 ### Rituals
-If you have an altar and some **Zeal** to spend, start preparing a ritual. It will take some time, but once it's ready it can swing the tides of battle. Rituals are unique to each faction!
+If you have an altar and some **Zeal** to spend, start preparing a ritual. It will take some time, but once it's ready it can swing the tides of battle.
 ![Rituals](https://i.ibb.co/FWSgK6g/Rituals.png)
 
 ### Upgrades
